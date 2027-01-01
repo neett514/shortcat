@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
   <title>ショートカット</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,12 +14,22 @@
     <form id="form">
       <input type="text" id="url" placeholder="YouTubeのリンクを貼り付け">
       <button type="submit">再生</button>
+      <button type="button" id="add">リストに追加</button>
     </form>
 
     <p id="message"></p>
-    <div id="player"></div>
+    <div id="player-box">
+      <div id="player"></div>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="playAll">連続再生</button>
+      <button type="button" id="next">次へ</button>
+    </div>
+    <ol id="list"></ol>
   </main>
 
   <script src="script.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>
