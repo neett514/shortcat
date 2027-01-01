@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f4f4f4;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  color: red;
+}
+
+#player iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+}
